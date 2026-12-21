@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">MLKit-Translate</string>
+  <string name="translated_text_hint">Translated text</string>
+  <string name="downloaded_models_label">Downloaded models: %1$s</string>
+  <string name="translate_progress">Translating&#8230;</string>
+  <string name="delete_model">Delete Model</string>
+  <string name="download_model">Download Model</string>
+  <string name="unknown_error">Unknown error occurred.</string>
+  <string name="source_text_hint">Source text</string>
+  <string name="speak_source">朗讀原文</string>
+  <string name="speak_target">朗讀翻譯結果</string>
+  <string name="tts_not_supported">不支援此語言的語音朗讀：%1$s</string>
+  <string name="tts_error">語音朗讀初始化失敗。</string>
+  <string name="default_source_text">Hello! Welcome to ML Kit Translation.</string>
+  <string name="zhuyin_keyboard_title">ㄅㄆㄇㄈ 注音鍵盤</string>
+  <string name="toggle_zhuyin_keyboard">注音鍵盤</string>
+  <string name="close">關閉</string>
+  <string name="space">空格</string>
+  <string name="backspace">⌫ 刪除</string>
+  <string name="symbol_backspace">⌫</string>
+  <string name="symbol_first_tone">ˉ</string>
+  <string name="switch_to_abc">ABC</string>
+  <string name="switch_to_zhuyin">ㄅㄆㄇ</string>
+  <string name="done">確認</string>
+  <string name="zhuyin_phonetic_label">注音：%1$s</string>
+</resources>
